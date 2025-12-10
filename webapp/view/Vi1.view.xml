@@ -1,0 +1,14 @@
+<mvc:View controllerName="project2.controller.Vi1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <content>
+        <Input id="idInpnum1" type="Number" placeholder="enter number" maxLength="10" width="300px"/>
+        <Input id="idInpnum2" type="Number" placeholder="enter number" maxLength="10"  width="300px"/>
+        <Button id="idbtnnum1" icon="sap-icon://add" type="Success" width="100px" text="Add" press="onCalculate"/>
+        <Button id="idbtnnum2" icon="sap-icon://negative" type="Negative" width="100px" text="Subtract" press="onCalculate"/>
+        <Button id="idbtnnum3" icon="sap-icon://decline" type="Success" width="100px" text="Multiply" press="onCalculate"/>
+        <Button id="idbtnnum4" icon="sap-icon://cancel" type="Negative" width="100px" text="Divide" press="onCalculate"/>
+    </content>
+    </Page>
+</mvc:View>
